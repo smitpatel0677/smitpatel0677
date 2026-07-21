@@ -6,7 +6,6 @@ I'm a student from India passionate about building websites, learning new techno
 
 ## 🚀 About Me
 
-- 🎓 Class 10 (GSEB) Student
 - 🏫 1st Year Computer Engineering Student at **Swarrnim Startup & Innovation University**
 - 🌱 Currently learning **HTML, CSS, PHP, and JavaScript**
 - ☁️ Interested in Web Development, Cloud Platforms, and Software Development
