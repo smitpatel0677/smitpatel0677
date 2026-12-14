@@ -25,27 +25,7 @@ I'm a student from India passionate about building websites, learning new techno
 
 ---
 
-# 📂 Projects
 
-## 🏆 Lazy Certificate
-
-A web application that generates fun digital certificates.
-
-🌐 https://lazy.bysrp.isroot.in
-
-**Status:** ✅ Completed
-
----
-
-## ☁️ Nexa Cloud
-
-A personal cloud storage platform developed as an experimental project.
-
-🌐 https://nexacloud.page.gd
-
-**Status:** 🚧 Personal Project
-
----
 
 ## 📊 GitHub Stats
 
@@ -71,7 +51,7 @@ A personal cloud storage platform developed as an experimental project.
 ## 📫 Connect
 
 - GitHub: https://github.com/smitpatel0677
+- Instagram: https://www.instagram.com/smitpatel0677
 
 ---
 
-> *"Every expert was once a beginner. Every project is a step forward."*
