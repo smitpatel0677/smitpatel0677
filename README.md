@@ -44,7 +44,7 @@ I'm a student from India passionate about building websites, learning new techno
 - Learn MySQL and Backend Development
 - Learn Linux and Server Management
 - Contribute to Open Source
-- Create useful products under **SRP Digital Studios**
+- Create useful products under **NeverDom Studios**
 
 ---
 
